@@ -3,7 +3,7 @@ Como utilizar el repositorio? (Wow,wow,wow, momento...[que es un repositorio?](h
 
 Como puedo utilizarlo? [Versión video](https://www.youtube.com/watch?v=HiXLkL42tMU), [Versión web](https://conociendogithub.readthedocs.io/en/latest/)
 
-### Resúmen
+### Resumen
 Pueden seguir los pasos de la imagen:
   1. Presionar en el botón "clone or download"
   2. Presionar "Download ZIP"
